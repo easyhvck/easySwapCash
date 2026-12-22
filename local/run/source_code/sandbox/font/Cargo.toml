@@ -1,0 +1,16 @@
+[package]
+name = "easyswapcash-local-web"
+version.workspace = true
+edition.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+dioxus = { version = "0.7", features = ["web"] }
+easyswapcash-local-shared = { path = "../../shared" }
+gloo-net = { version = "0.6", features = ["http", "json"] }
+gloo-timers = { version = "0.3", features = ["futures"] }
+serde.workspace = true
+serde_json.workspace = true
+web-sys = { version = "0.3", features = ["Window", "Navigator", "Clipboard", "Location"] }
